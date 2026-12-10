@@ -1,0 +1,439 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0660D9FE6E6270DC03061B79 /* CaptureSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A0D0B141FFC36F82EFB38B /* CaptureSession.swift */; };
+		09CE33B6538E22D6E1BE7C7E /* CaptureOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 637C94C8AE747DFF0CCC706B /* CaptureOverlayView.swift */; };
+		0DD052910DDE178E1C67FEB9 /* RecordingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED1DAAC113FB59F251266ACC /* RecordingController.swift */; };
+		1BF5AA624E8215C40718F6A4 /* AnnotationRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09D82F384E931ADF73682EF4 /* AnnotationRenderer.swift */; };
+		1BF9E0E140657AA650FC5B1E /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD507C7EA5A31EFBAD5050D6 /* Config.swift */; };
+		3CC292A604D59310805DCA60 /* ColorPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A375D1DD234942628A5032A7 /* ColorPicker.swift */; };
+		3D5BFA34054D09C3E4711E61 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1D1DCFF05EDAC6B28C89F79 /* HotkeyManager.swift */; };
+		4D44D26F8EC4971A6DA36CDE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6861416FF1E29BAB46F48D86 /* Assets.xcassets */; };
+		4E7E9BBB4EF6FF3DB1816F17 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A7EB8ED49510AA7F392D851 /* DesignSystem.swift */; };
+		52FD24A7473D4B1D3C8BAEED /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B53AE772DB38C5DDAC2DA2B0 /* SettingsView.swift */; };
+		6766C92075E91DFC9511434D /* ImageUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A46EF86982C11A6AFE775C5 /* ImageUtils.swift */; };
+		71E817F2E9E9B57DFAC7DF74 /* CaptureScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19EA7A605A5C3134FE5B26AB /* CaptureScene.swift */; };
+		75571518EA99BB5B5B8BB06E /* LongCaptureController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E79A80AE79343714B224BBC /* LongCaptureController.swift */; };
+		7679E624BB7A415FD3533360 /* ScreenCaptureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 814B1330B4F7BB581E44ACF0 /* ScreenCaptureService.swift */; };
+		789F650C13E071B67CE332E1 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE90EAD05CCEBC912C05966F /* OCRService.swift */; };
+		7CAE9C89FA561D48A0414063 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D6B791FFAF5061D0D4259 /* LaunchAtLogin.swift */; };
+		84649E2E26F2F1199073BD78 /* Annotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F930AA67C053F3C720C102B /* Annotation.swift */; };
+		84CC9220170530DAF009B6B5 /* OCRPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC4BB09E31708C4FBF600D21 /* OCRPanel.swift */; };
+		8AE9F5384D659ED327E81D7E /* ScreenRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C835F25E429E3DC9A16EB275 /* ScreenRecorder.swift */; };
+		950B4E67C986B615B2751345 /* SnapCornerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E27E2C731B3E3AD105D0A2 /* SnapCornerApp.swift */; };
+		AD8C1B856A4B6141D98E2D4B /* CaptureChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2D5BDA07DFCA1D3BA17C71D /* CaptureChrome.swift */; };
+		BB9CFF347A7B770942647319 /* ScrollingStitcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = C041C4852F93FA99593D731D /* ScrollingStitcher.swift */; };
+		C6BBFE853700DFD01C27CCE6 /* L10nTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0454411CC174A6544640CADD /* L10nTable.swift */; };
+		C6BD99B04207AA3772165971 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0336E20D42C0972269FFFD1 /* L10n.swift */; };
+		E1E91FD731AFFA3BA802E31A /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2056AA6A67B32C22EC6FE2B8 /* AppEnvironment.swift */; };
+		EC62FFA60861F74BF73D9A7C /* ImageResultWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = E120F2CAF6E632456BF7EA0A /* ImageResultWindow.swift */; };
+		807E8D031D107138E904373E /* CaptureHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF31F366B366897DB1483EFB /* CaptureHistory.swift */; };
+		EDD403F5117AC609E21AD718 /* PinWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 602F6FB0DEF5A7E0D95EF755 /* PinWindow.swift */; };
+		FA4B2E8FE39318E08817AB7B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 544547EA711825F9B9DA17E3 /* AppDelegate.swift */; };
+		9902C567A3AC7E62DA7201F5 /* CaptureCLI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F8C29F9E00D9AA66E7FAC4A /* CaptureCLI.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F16A6AC00C0241CE8D2FB3BE /* LocalSigning.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = LocalSigning.xcconfig; sourceTree = "<group>"; };
+		03E27E2C731B3E3AD105D0A2 /* SnapCornerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapCornerApp.swift; sourceTree = "<group>"; };
+		0454411CC174A6544640CADD /* L10nTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10nTable.swift; sourceTree = "<group>"; };
+		079D6B791FFAF5061D0D4259 /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
+		09D82F384E931ADF73682EF4 /* AnnotationRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationRenderer.swift; sourceTree = "<group>"; };
+		133807A42024F3DDD19DC5C8 /* SnapCorner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnapCorner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		19EA7A605A5C3134FE5B26AB /* CaptureScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureScene.swift; sourceTree = "<group>"; };
+		1A46EF86982C11A6AFE775C5 /* ImageUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageUtils.swift; sourceTree = "<group>"; };
+		1F930AA67C053F3C720C102B /* Annotation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Annotation.swift; sourceTree = "<group>"; };
+		2056AA6A67B32C22EC6FE2B8 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		3E79A80AE79343714B224BBC /* LongCaptureController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LongCaptureController.swift; sourceTree = "<group>"; };
+		544547EA711825F9B9DA17E3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3F8C29F9E00D9AA66E7FAC4A /* CaptureCLI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureCLI.swift; sourceTree = "<group>"; };
+		602F6FB0DEF5A7E0D95EF755 /* PinWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinWindow.swift; sourceTree = "<group>"; };
+		637C94C8AE747DFF0CCC706B /* CaptureOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureOverlayView.swift; sourceTree = "<group>"; };
+		6861416FF1E29BAB46F48D86 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		814B1330B4F7BB581E44ACF0 /* ScreenCaptureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureService.swift; sourceTree = "<group>"; };
+		8A7EB8ED49510AA7F392D851 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		A0A0D0B141FFC36F82EFB38B /* CaptureSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureSession.swift; sourceTree = "<group>"; };
+		A375D1DD234942628A5032A7 /* ColorPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorPicker.swift; sourceTree = "<group>"; };
+		B1D1DCFF05EDAC6B28C89F79 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		B53AE772DB38C5DDAC2DA2B0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C041C4852F93FA99593D731D /* ScrollingStitcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollingStitcher.swift; sourceTree = "<group>"; };
+		C2D5BDA07DFCA1D3BA17C71D /* CaptureChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureChrome.swift; sourceTree = "<group>"; };
+		C835F25E429E3DC9A16EB275 /* ScreenRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenRecorder.swift; sourceTree = "<group>"; };
+		CD507C7EA5A31EFBAD5050D6 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		E120F2CAF6E632456BF7EA0A /* ImageResultWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageResultWindow.swift; sourceTree = "<group>"; };
+		BF31F366B366897DB1483EFB /* CaptureHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureHistory.swift; sourceTree = "<group>"; };
+		EC4BB09E31708C4FBF600D21 /* OCRPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRPanel.swift; sourceTree = "<group>"; };
+		ED1DAAC113FB59F251266ACC /* RecordingController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingController.swift; sourceTree = "<group>"; };
+		F0336E20D42C0972269FFFD1 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		FE90EAD05CCEBC912C05966F /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		10E123475A16F2C54F64FC3D /* Pin */ = {
+			isa = PBXGroup;
+			children = (
+				602F6FB0DEF5A7E0D95EF755 /* PinWindow.swift */,
+			);
+			path = Pin;
+			sourceTree = "<group>";
+		};
+		1138899BD191D3CA4E3DA2DB /* LongCapture */ = {
+			isa = PBXGroup;
+			children = (
+				3E79A80AE79343714B224BBC /* LongCaptureController.swift */,
+				C041C4852F93FA99593D731D /* ScrollingStitcher.swift */,
+			);
+			path = LongCapture;
+			sourceTree = "<group>";
+		};
+		14B3C4D09965CF363D700B76 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6861416FF1E29BAB46F48D86 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		19661DED5382A23DDF429202 = {
+			isa = PBXGroup;
+			children = (
+				F16A6AC00C0241CE8D2FB3BE /* LocalSigning.xcconfig */,
+				E7EABF4134E8D46D3D1A94D4 /* SnapCorner */,
+				B1D3C684FD6945DED114A885 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		53A57527A95635D5C043BBE2 /* Picker */ = {
+			isa = PBXGroup;
+			children = (
+				A375D1DD234942628A5032A7 /* ColorPicker.swift */,
+			);
+			path = Picker;
+			sourceTree = "<group>";
+		};
+		54A0E163D5909778042600CB /* Hotkeys */ = {
+			isa = PBXGroup;
+			children = (
+				B1D1DCFF05EDAC6B28C89F79 /* HotkeyManager.swift */,
+			);
+			path = Hotkeys;
+			sourceTree = "<group>";
+		};
+		5FB3D7EEA1C7A04BE91F1F65 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				C2D5BDA07DFCA1D3BA17C71D /* CaptureChrome.swift */,
+				637C94C8AE747DFF0CCC706B /* CaptureOverlayView.swift */,
+				19EA7A605A5C3134FE5B26AB /* CaptureScene.swift */,
+				A0A0D0B141FFC36F82EFB38B /* CaptureSession.swift */,
+				814B1330B4F7BB581E44ACF0 /* ScreenCaptureService.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		697612F0503C42FEF8FD66FB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CD507C7EA5A31EFBAD5050D6 /* Config.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		712A7F5C8C54E69CEB4EF6F2 /* OCR */ = {
+			isa = PBXGroup;
+			children = (
+				EC4BB09E31708C4FBF600D21 /* OCRPanel.swift */,
+				FE90EAD05CCEBC912C05966F /* OCRService.swift */,
+			);
+			path = OCR;
+			sourceTree = "<group>";
+		};
+		73E7D42BFD3A288D45B671FF /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				1F930AA67C053F3C720C102B /* Annotation.swift */,
+				09D82F384E931ADF73682EF4 /* AnnotationRenderer.swift */,
+				E120F2CAF6E632456BF7EA0A /* ImageResultWindow.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		89EB4C025A11C2ADEC6ECC85 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B53AE772DB38C5DDAC2DA2B0 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A53BF251C04AFBA0FF13972C /* Recording */ = {
+			isa = PBXGroup;
+			children = (
+				ED1DAAC113FB59F251266ACC /* RecordingController.swift */,
+				C835F25E429E3DC9A16EB275 /* ScreenRecorder.swift */,
+			);
+			path = Recording;
+			sourceTree = "<group>";
+		};
+		B1D3C684FD6945DED114A885 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				133807A42024F3DDD19DC5C8 /* SnapCorner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BA4A87F954A45D97B3FFE92D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				544547EA711825F9B9DA17E3 /* AppDelegate.swift */,
+				3F8C29F9E00D9AA66E7FAC4A /* CaptureCLI.swift */,
+				2056AA6A67B32C22EC6FE2B8 /* AppEnvironment.swift */,
+				079D6B791FFAF5061D0D4259 /* LaunchAtLogin.swift */,
+				03E27E2C731B3E3AD105D0A2 /* SnapCornerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D990EE52F28EB607DA35F894 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				8A7EB8ED49510AA7F392D851 /* DesignSystem.swift */,
+				1A46EF86982C11A6AFE775C5 /* ImageUtils.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		E7EABF4134E8D46D3D1A94D4 /* SnapCorner */ = {
+			isa = PBXGroup;
+			children = (
+				BA4A87F954A45D97B3FFE92D /* App */,
+				5FB3D7EEA1C7A04BE91F1F65 /* Capture */,
+				73E7D42BFD3A288D45B671FF /* Editor */,
+				CD5EE6EF86C2B42B447E4634 /* History */,
+				54A0E163D5909778042600CB /* Hotkeys */,
+				18BE11D6DD8586D735132022 /* Localization */,
+				1138899BD191D3CA4E3DA2DB /* LongCapture */,
+				697612F0503C42FEF8FD66FB /* Models */,
+				712A7F5C8C54E69CEB4EF6F2 /* OCR */,
+				53A57527A95635D5C043BBE2 /* Picker */,
+				10E123475A16F2C54F64FC3D /* Pin */,
+				A53BF251C04AFBA0FF13972C /* Recording */,
+				14B3C4D09965CF363D700B76 /* Resources */,
+				89EB4C025A11C2ADEC6ECC85 /* Settings */,
+				D990EE52F28EB607DA35F894 /* Support */,
+			);
+			path = SnapCorner;
+			sourceTree = "<group>";
+		};
+		CD5EE6EF86C2B42B447E4634 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				BF31F366B366897DB1483EFB /* CaptureHistory.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		18BE11D6DD8586D735132022 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				F0336E20D42C0972269FFFD1 /* L10n.swift */,
+				0454411CC174A6544640CADD /* L10nTable.swift */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AC0C8B8DEA3D71EC04460C00 /* SnapCorner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2AA3A8707C1B06C419E6E906 /* Build configuration list for PBXNativeTarget "SnapCorner" */;
+			buildPhases = (
+				B0D1702F5F932BE593FBCD5D /* Sources */,
+				B37D245AA85CAE39F40ED3E8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SnapCorner;
+			packageProductDependencies = (
+			);
+			productName = SnapCorner;
+			productReference = 133807A42024F3DDD19DC5C8 /* SnapCorner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		273F047D1A4E4B72E2CBB4B0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AC0C8B8DEA3D71EC04460C00 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 4EF536441404A442CB1D4944 /* Build configuration list for PBXProject "SnapCorner" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 19661DED5382A23DDF429202;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B1D3C684FD6945DED114A885 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC0C8B8DEA3D71EC04460C00 /* SnapCorner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B37D245AA85CAE39F40ED3E8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D44D26F8EC4971A6DA36CDE /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B0D1702F5F932BE593FBCD5D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84649E2E26F2F1199073BD78 /* Annotation.swift in Sources */,
+				1BF5AA624E8215C40718F6A4 /* AnnotationRenderer.swift in Sources */,
+				FA4B2E8FE39318E08817AB7B /* AppDelegate.swift in Sources */,
+				9902C567A3AC7E62DA7201F5 /* CaptureCLI.swift in Sources */,
+				E1E91FD731AFFA3BA802E31A /* AppEnvironment.swift in Sources */,
+				AD8C1B856A4B6141D98E2D4B /* CaptureChrome.swift in Sources */,
+				09CE33B6538E22D6E1BE7C7E /* CaptureOverlayView.swift in Sources */,
+				71E817F2E9E9B57DFAC7DF74 /* CaptureScene.swift in Sources */,
+				0660D9FE6E6270DC03061B79 /* CaptureSession.swift in Sources */,
+				3CC292A604D59310805DCA60 /* ColorPicker.swift in Sources */,
+				1BF9E0E140657AA650FC5B1E /* Config.swift in Sources */,
+				4E7E9BBB4EF6FF3DB1816F17 /* DesignSystem.swift in Sources */,
+				3D5BFA34054D09C3E4711E61 /* HotkeyManager.swift in Sources */,
+				EC62FFA60861F74BF73D9A7C /* ImageResultWindow.swift in Sources */,
+				807E8D031D107138E904373E /* CaptureHistory.swift in Sources */,
+				6766C92075E91DFC9511434D /* ImageUtils.swift in Sources */,
+				C6BD99B04207AA3772165971 /* L10n.swift in Sources */,
+				C6BBFE853700DFD01C27CCE6 /* L10nTable.swift in Sources */,
+				7CAE9C89FA561D48A0414063 /* LaunchAtLogin.swift in Sources */,
+				75571518EA99BB5B5B8BB06E /* LongCaptureController.swift in Sources */,
+				84CC9220170530DAF009B6B5 /* OCRPanel.swift in Sources */,
+				789F650C13E071B67CE332E1 /* OCRService.swift in Sources */,
+				EDD403F5117AC609E21AD718 /* PinWindow.swift in Sources */,
+				0DD052910DDE178E1C67FEB9 /* RecordingController.swift in Sources */,
+				7679E624BB7A415FD3533360 /* ScreenCaptureService.swift in Sources */,
+				8AE9F5384D659ED327E81D7E /* ScreenRecorder.swift in Sources */,
+				BB9CFF347A7B770942647319 /* ScrollingStitcher.swift in Sources */,
+				52FD24A7473D4B1D3C8BAEED /* SettingsView.swift in Sources */,
+				950B4E67C986B615B2751345 /* SnapCornerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3E349EB7ACE68CB45BC239D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F16A6AC00C0241CE8D2FB3BE /* LocalSigning.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_HARDENED_RUNTIME = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_SWIFT_FLAGS = "-Xfrontend -strict-concurrency=minimal";
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5AC1F785FCD803929993D21F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F16A6AC00C0241CE8D2FB3BE /* LocalSigning.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGNING_REQUIRED = YES;
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_HARDENED_RUNTIME = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				OTHER_SWIFT_FLAGS = "-Xfrontend -strict-concurrency=minimal";
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9E18E379569993BE30261C73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SnapCorner/SnapCorner.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SnapCorner/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sniplite.mac;
+				PRODUCT_NAME = SnapCorner;
+			};
+			name = Debug;
+		};
+		E7DFC2093EE6B09ED6603AAF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SnapCorner/SnapCorner.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SnapCorner/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sniplite.mac;
+				PRODUCT_NAME = SnapCorner;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2AA3A8707C1B06C419E6E906 /* Build configuration list for PBXNativeTarget "SnapCorner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9E18E379569993BE30261C73 /* Debug */,
+				E7DFC2093EE6B09ED6603AAF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4EF536441404A442CB1D4944 /* Build configuration list for PBXProject "SnapCorner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E349EB7ACE68CB45BC239D1 /* Debug */,
+				5AC1F785FCD803929993D21F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 273F047D1A4E4B72E2CBB4B0 /* Project object */;
+}

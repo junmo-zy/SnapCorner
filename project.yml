@@ -1,0 +1,62 @@
+name: SnapCorner
+options:
+  bundleIdPrefix: com.sniplite
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+configFiles:
+  Debug: LocalSigning.xcconfig
+  Release: LocalSigning.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGNING_REQUIRED: YES
+    CODE_SIGNING_ALLOWED: YES
+    ENABLE_HARDENED_RUNTIME: NO
+    SWIFT_STRICT_CONCURRENCY: minimal
+    CLANG_ENABLE_MODULES: YES
+    OTHER_SWIFT_FLAGS: "-Xfrontend -strict-concurrency=minimal"
+targets:
+  SnapCorner:
+    type: application
+    platform: macOS
+    sources:
+      - path: SnapCorner
+        excludes:
+          - "Info.plist"
+          - "SnapCorner.entitlements"
+    info:
+      path: SnapCorner/Info.plist
+      properties:
+        CFBundleDisplayName: SnapCorner
+        CFBundleName: SnapCorner
+        CFBundleShortVersionString: "1.1.2"
+        CFBundleVersion: "10"
+        CFBundleURLTypes:
+          - CFBundleURLName: SnapCorner local commands
+            CFBundleURLSchemes: [snapcorner-command, sniplite-command]
+        LSMinimumSystemVersion: "14.0"
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.utilities
+        NSMicrophoneUsageDescription: SnapCorner records the microphone when you ask it to.
+        NSScreenCaptureUsageDescription: SnapCorner captures the screen to take screenshots and record video.
+        NSAccessibilityUsageDescription: SnapCorner reads on-screen elements to make selecting windows easier.
+        NSAppleEventsUsageDescription: SnapCorner can control apps for scrolling capture.
+        CFBundleIconFile: AppIcon
+        NSPrincipalClass: NSApplication
+        NSSupportsAutomaticGraphicsSwitching: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sniplite.mac
+        PRODUCT_NAME: SnapCorner
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: SnapCorner/Info.plist
+    entitlements:
+      path: SnapCorner/SnapCorner.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
