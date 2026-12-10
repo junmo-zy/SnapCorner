@@ -78,7 +78,13 @@ snip='/Applications/SnapCorner.app/Contents/MacOS/SnapCorner'
 
 ## 安装
 
-支持 macOS 14 及以上版本，兼容 Apple 芯片和 Intel Mac。按[构建说明](./docs/构建.md)编译后，将 `build/local/SnapCorner.app` 拖入「应用程序」文件夹，打开后即可从菜单栏开始截图。
+支持 macOS 14 及以上版本，兼容 Apple 芯片和 Intel Mac。
+
+1. [下载 SnapCorner 的 Mac 安装包](https://github.com/junmo-zy/SnapCorner/releases/latest/download/SnapCorner-macOS.zip)。
+2. 解压后将 `SnapCorner.app` 拖入「应用程序」文件夹。
+3. 打开 SnapCorner，从菜单栏开始截图。
+
+发布包使用本地代码签名，未经 Apple 公证。
 
 ### 第一次运行要开权限
 
