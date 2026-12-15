@@ -34,8 +34,8 @@ targets:
       properties:
         CFBundleDisplayName: SnapCorner
         CFBundleName: SnapCorner
-        CFBundleShortVersionString: "1.1.2"
-        CFBundleVersion: "10"
+        CFBundleShortVersionString: "1.1.4"
+        CFBundleVersion: "12"
         CFBundleURLTypes:
           - CFBundleURLName: SnapCorner local commands
             CFBundleURLSchemes: [snapcorner-command, sniplite-command]

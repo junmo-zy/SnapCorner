@@ -96,16 +96,15 @@ enum PinMenuAction {
     case settings
 }
 
+private final class ImagePinPanel: NSPanel {
+    override var canBecomeKey: Bool { true }
+}
+
 final class PinContentView: NSView {
     unowned let controller: PinWindowController
     var label: String?
     var labelTimer: Timer?
-    private var dragStart: CGPoint?
-    private var initialFrame: CGRect = .zero
-    private var resizing = false
-    private var resizeStart: CGPoint = .zero
-    private var resizeZoom: CGFloat = 1
-    private var opacityDrag = false
+    private var resizeStart: (x: CGFloat, width: CGFloat, zoom: CGFloat)?
 
     init(controller: PinWindowController) {
         self.controller = controller
@@ -153,44 +152,32 @@ final class PinContentView: NSView {
     }
 
     override func mouseDown(with event: NSEvent) {
-        window?.makeKey()
-        window?.makeFirstResponder(self)
+        guard let window else { return }
+        window.makeKey()
+        window.makeFirstResponder(self)
+        resizeStart = nil
         if event.clickCount >= 2 {
             if PinManager.shared.allowsMouseClose() { controller.close() }
             return
         }
         let point = convert(event.locationInWindow, from: nil)
         let grip: CGFloat = 12
-        resizing = point.x >= bounds.width - grip && point.y >= bounds.height - grip
-        if resizing {
-            resizeStart = event.locationInWindow
-            resizeZoom = controller.zoom
+        if point.x >= bounds.width - grip && point.y >= bounds.height - grip {
+            resizeStart = (event.locationInWindow.x, bounds.width, controller.zoom)
         } else {
-            dragStart = event.locationInWindow
-            initialFrame = window?.frame ?? .zero
-            NSCursor.closedHand.set()
+            window.performDrag(with: event)
         }
     }
 
     override func mouseDragged(with event: NSEvent) {
-        guard let window else { return }
-        if resizing {
-            let delta = event.locationInWindow.x - resizeStart.x
-            let width = max(30, initialFrame.width + delta)
-            let ratio = width / max(1, initialFrame.width)
-            controller.setZoom(resizeZoom * ratio, anchoredAt: window.frame.origin, label: true)
-        } else if let start = dragStart {
-            let delta = CGPoint(x: event.locationInWindow.x - start.x, y: event.locationInWindow.y - start.y)
-            window.setFrameOrigin(CGPoint(x: initialFrame.minX + delta.x, y: initialFrame.minY + delta.y))
-            dragStart = CGPoint(x: event.locationInWindow.x, y: event.locationInWindow.y)
-            initialFrame = window.frame
-        }
+        guard let start = resizeStart else { return }
+        let width = max(30, start.width + event.locationInWindow.x - start.x)
+        let topLeft = convert(CGPoint.zero, to: nil)
+        controller.setZoom(start.zoom * width / max(1, start.width), anchoredAt: topLeft, label: true)
     }
 
     override func mouseUp(with event: NSEvent) {
-        dragStart = nil
-        resizing = false
-        NSCursor.openHand.set()
+        resizeStart = nil
     }
 
     override func scrollWheel(with event: NSEvent) {
@@ -268,20 +255,17 @@ final class PinWindowController {
                 size = CGSize(width: originalSize.width * fit, height: originalSize.height * fit)
             }
         }
-        var origin = CGPoint(x: 0, y: 0)
-        if let point {
-            origin = CGPoint(x: point.x, y: point.y - size.height)
-        } else if let screen {
-            origin = CGPoint(x: screen.visibleFrame.midX - size.width / 2,
-                             y: screen.visibleFrame.midY - size.height / 2)
+        var origin = CGPoint.zero
+        if let center = point ?? screen?.visibleFrame.center {
+            origin = CGPoint(x: center.x - size.width / 2, y: center.y - size.height / 2)
         }
         if let screen {
             origin.x = min(max(origin.x, screen.visibleFrame.minX + 8), screen.visibleFrame.maxX - size.width - 8)
             origin.y = min(max(origin.y, screen.visibleFrame.minY + 8), screen.visibleFrame.maxY - size.height - 8)
         }
-        panel = NSPanel(contentRect: CGRect(origin: origin, size: size),
-                        styleMask: [.borderless, .nonactivatingPanel],
-                        backing: .buffered, defer: false)
+        panel = ImagePinPanel(contentRect: CGRect(origin: origin, size: size),
+                              styleMask: [.borderless, .nonactivatingPanel],
+                              backing: .buffered, defer: false)
         panel.level = top ? .floating : .normal
         panel.isOpaque = false
         panel.backgroundColor = .clear

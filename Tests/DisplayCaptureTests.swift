@@ -72,6 +72,29 @@ struct DisplayCaptureTests {
         print("Incremental history, eviction order, repeated delete, restart and disk refresh passed.")
     }
 
+    @MainActor static func checkImagePins(image: CGImage) {
+        let manager = PinManager.shared
+        let screen = NSScreen.screens.last!.visibleFrame
+        let pointer = CGPoint(x: screen.midX + 40, y: screen.midY - 30)
+        manager.pin(image: image, scale: 2, appName: "Fixture", at: pointer, record: false)
+        guard let window = NSApp.windows.first(where: { $0.contentView is PinContentView }) else {
+            fatalError("Missing image pin")
+        }
+        precondition(abs(window.frame.midX - pointer.x) <= 1 && abs(window.frame.midY - pointer.y) <= 1)
+        manager.pin(image: image, scale: 1, appName: "Fixture", record: false)
+        let other = manager.pins.last!
+        precondition(window.canBecomeKey)
+        window.makeKeyAndOrderFront(nil)
+        precondition(window.firstResponder is PinContentView)
+        let escape = NSEvent.keyEvent(with: .keyDown, location: .zero, modifierFlags: [], timestamp: 0,
+                                     windowNumber: window.windowNumber, context: nil, characters: "\u{1b}",
+                                     charactersIgnoringModifiers: "\u{1b}", isARepeat: false, keyCode: 53)!
+        window.sendEvent(escape)
+        precondition(!window.isVisible && manager.pins.count == 1 && manager.pins.first === other)
+        other.close()
+        print("Image pins center on the pointer and Escape closes only the focused pin.")
+    }
+
     @MainActor static func main() async throws {
         _ = NSApplication.shared
         let screen = NSScreen.screens[0]
@@ -179,6 +202,7 @@ struct DisplayCaptureTests {
         precondition(composite.pixelColor(at: sample)?.hexRGB == expected.pixelColor(at: sample)?.hexRGB)
         precondition(composite.pixelColor(at: sample)?.hexRGB != testBase.pixelColor(at: sample)?.hexRGB)
         editor.close()
+        checkImagePins(image: composite)
 
         let temp = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
         defer { try? FileManager.default.removeItem(at: temp) }
